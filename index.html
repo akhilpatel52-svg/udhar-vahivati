@@ -3,122 +3,343 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Udhar Vahivati — Boliye, Khata Apne Aap Likh Jayega</title>
-<meta name="description" content="Udhar Vahivati: chhoti dukano ke liye voice se chalne wala digital khata. Boliye, udhaar-jama apne aap likh jayega. Customer-wise hisaab, raat ko hisaab message, order list.">
+<title>Udhar Vahivati — Boliye, Khata Apne Aap Likh Jayega | Voice Digital Khata</title>
+<meta name="description" content="Udhar Vahivati: chhoti dukano ke liye WhatsApp par voice se chalne wala digital khata. Gujarati, Hindi, English mix me boliye — udhaar-jama customer-wise apne aap likh jayega. 7 din free trial.">
+<meta property="og:title" content="Udhar Vahivati — Boliye, khata apne aap likh jayega">
+<meta property="og:description" content="WhatsApp voice note se udhaar-jama khata. 7 din free trial.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://udharvahivati.in/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b3d2e'/><text x='50' y='68' font-size='54' text-anchor='middle' fill='%23f5b942' font-family='Georgia' font-weight='bold'>U</text></svg>">
 <style>
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1c2430;background:#fffaf2;line-height:1.6}
-  .wrap{max-width:760px;margin:0 auto;padding:0 20px}
-  header{background:linear-gradient(135deg,#7a2e0e,#b45309);color:#fff;padding:56px 0 48px;text-align:center}
-  .logo{font-size:44px;line-height:1}
-  h1{font-size:38px;margin:10px 0 6px;letter-spacing:.5px}
-  .tag{font-size:19px;opacity:.95}
-  .sub{margin-top:12px;font-size:15px;opacity:.85}
-  .btn{display:inline-block;margin-top:26px;background:#25d366;color:#fff;font-weight:700;font-size:17px;padding:14px 30px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25)}
-  section{padding:38px 0 8px}
-  h2{font-size:24px;color:#7a2e0e;margin-bottom:14px}
-  .cards{display:grid;grid-template-columns:1fr;gap:14px}
-  @media(min-width:560px){.cards{grid-template-columns:1fr 1fr}}
-  .card{background:#fff;border:1px solid #f0e2cf;border-radius:14px;padding:18px}
-  .card .ic{font-size:28px}
-  .card h3{font-size:17px;margin:6px 0 4px}
-  .card p{font-size:15px;color:#444}
-  .steps{background:#fff;border:1px solid #f0e2cf;border-radius:14px;padding:20px 20px 8px}
-  .steps li{margin:0 0 12px 20px;font-size:16px}
-  .price{display:grid;grid-template-columns:1fr;gap:14px}
-  @media(min-width:560px){.price{grid-template-columns:1fr 1fr}}
-  .plan{background:#fff;border:2px solid #f0e2cf;border-radius:16px;padding:22px;text-align:center}
-  .plan.hot{border-color:#b45309}
-  .plan h3{font-size:17px;color:#7a2e0e}
-  .amt{font-size:34px;font-weight:800;margin:8px 0 2px}
-  .amt span{font-size:15px;font-weight:500;color:#666}
-  .plan p{font-size:14px;color:#555}
-  .contact{background:#fff;border:1px solid #f0e2cf;border-radius:14px;padding:20px;font-size:16px}
-  .contact a{color:#b45309;font-weight:600;text-decoration:none}
-  .privacy{font-size:14px;color:#555;background:#fdf3e3;border-radius:14px;padding:18px 20px}
-  footer{margin-top:40px;background:#2b1a10;color:#e8dccb;padding:28px 0;text-align:center;font-size:14px}
-  footer b{color:#fff}
+:root{--green:#0b3d2e;--green2:#0e5c44;--gold:#f5b942;--cream:#fffaf0;--ink:#16211c;--mut:#5b6b62;--line:#e7ddc9;--wa:#22c55e}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Noto Sans",sans-serif;color:var(--ink);background:#fff;line-height:1.65}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+a{text-decoration:none}
+/* Nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(11,61,46,.97);backdrop-filter:blur(6px);box-shadow:0 2px 18px rgba(0,0,0,.18)}
+.navin{display:flex;align-items:center;justify-content:space-between;padding:13px 20px;max-width:1120px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:11px;color:#fff;font-weight:800;font-size:20px;letter-spacing:.3px}
+.brand .mark{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--gold),#e08a1e);color:var(--green);display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:22px;font-weight:bold}
+.brand small{display:block;font-size:10.5px;font-weight:600;color:#bfe3d4;letter-spacing:1.6px;text-transform:uppercase}
+.navlinks{display:none;gap:26px}
+.navlinks a{color:#dcefe6;font-size:15px;font-weight:600}
+.navlinks a:hover{color:var(--gold)}
+.navcta{background:var(--wa);color:#fff!important;padding:9px 18px;border-radius:999px;font-weight:700}
+@media(min-width:820px){.navlinks{display:flex;align-items:center}}
+/* Hero */
+.hero{background:radial-gradient(900px 480px at 85% -10%,#177a5b 0%,transparent 60%),linear-gradient(150deg,#082e22,#0b3d2e 55%,#0e5c44);color:#fff;padding:64px 0 70px;overflow:hidden}
+.herogrid{display:grid;gap:44px;align-items:center}
+@media(min-width:900px){.herogrid{grid-template-columns:1.15fr .85fr}}
+.pill{display:inline-block;background:rgba(245,185,66,.16);border:1px solid rgba(245,185,66,.55);color:var(--gold);font-weight:700;font-size:13px;padding:6px 14px;border-radius:999px;letter-spacing:.4px}
+h1{font-size:clamp(36px,6vw,58px);line-height:1.12;margin:18px 0 14px;font-weight:800;letter-spacing:-.5px}
+h1 .hl{color:var(--gold)}
+.herosub{font-size:clamp(16px,2.4vw,19px);color:#d7ece2;max-width:560px}
+.herobtns{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:9px;font-weight:800;font-size:16.5px;padding:15px 28px;border-radius:999px;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 10px 26px rgba(34,197,94,.35)}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.45);color:#fff}
+.heronote{margin-top:16px;font-size:14px;color:#a9cfbe}
+.heronote b{color:#fff}
+/* Phone mockup */
+.phone{width:min(330px,88vw);margin:0 auto;background:#111;border-radius:42px;padding:11px;box-shadow:0 34px 70px rgba(0,0,0,.45),inset 0 0 0 2px #333;transform:rotate(1.5deg)}
+.screen{background:#e9e2d5;border-radius:33px;overflow:hidden}
+.wahead{background:#075e54;color:#fff;padding:13px 16px;display:flex;align-items:center;gap:11px}
+.wahead .av{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--gold),#e08a1e);color:var(--green);font-family:Georgia,serif;font-weight:bold;display:flex;align-items:center;justify-content:center;font-size:18px}
+.wahead b{font-size:15.5px;display:block;line-height:1.2}
+.wahead span{font-size:12px;color:#bfe3d4}
+.chat{padding:16px 13px 20px;display:flex;flex-direction:column;gap:10px;background:radial-gradient(circle at 20% 10%,rgba(255,255,255,.5),transparent 40%),#e9e2d5}
+.msg{max-width:86%;padding:10px 13px;border-radius:13px;font-size:14px;line-height:1.5;box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.msg.me{align-self:flex-end;background:#d9fdd3;border-top-right-radius:3px}
+.msg.bot{align-self:flex-start;background:#fff;border-top-left-radius:3px}
+.msg .t{display:block;text-align:right;font-size:10.5px;color:#7a8a80;margin-top:4px}
+.voice{display:flex;align-items:center;gap:9px}
+.voice .play{width:34px;height:34px;border-radius:50%;background:#075e54;color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;flex:none}
+.wave{display:flex;align-items:center;gap:2.5px;height:26px}
+.wave i{width:3px;border-radius:2px;background:#8fb8a5;display:block}
+.msg table{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:5px}
+.msg td{padding:3px 0;border-bottom:1px dashed #e3e3e3}
+.msg td:last-child{text-align:right;font-weight:700}
+.msg .tot td{border-bottom:none;border-top:1.5px solid #075e54;font-weight:800;color:#075e54}
+.confirm{display:flex;gap:8px;margin-top:9px}
+.confirm span{flex:1;text-align:center;font-weight:700;font-size:13px;padding:7px 0;border-radius:9px}
+.confirm .yes{background:#22c55e;color:#fff}
+.confirm .no{background:#f1f1f1;color:#555}
+/* Strip */
+.strip{background:var(--cream);border-bottom:1px solid var(--line)}
+.stripin{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;padding:26px 20px;max-width:1120px;margin:0 auto;text-align:center}
+@media(min-width:820px){.stripin{grid-template-columns:repeat(4,1fr)}}
+.strip b{display:block;font-size:24px;color:var(--green)}
+.strip span{font-size:13.5px;color:var(--mut);font-weight:600}
+/* Sections */
+section{padding:72px 0 10px}
+.kicker{color:#c47b12;font-weight:800;letter-spacing:2px;font-size:12.5px;text-transform:uppercase}
+h2{font-size:clamp(27px,4.4vw,38px);line-height:1.2;color:var(--green);margin:8px 0 12px;letter-spacing:-.4px}
+.lead{color:var(--mut);font-size:17px;max-width:680px}
+.grid{display:grid;gap:18px;margin-top:36px}
+@media(min-width:640px){.grid.c2{grid-template-columns:1fr 1fr}.grid.c3{grid-template-columns:repeat(3,1fr)}}
+.card{background:#fff;border:1px solid #eee3cd;border-radius:18px;padding:26px;box-shadow:0 6px 22px rgba(90,60,10,.05);transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(90,60,10,.10)}
+.card .ic{width:52px;height:52px;border-radius:15px;background:linear-gradient(135deg,#eaf6f0,#fdf3dd);display:flex;align-items:center;justify-content:center;font-size:26px}
+.card h3{font-size:18px;margin:14px 0 6px;color:var(--green)}
+.card p{font-size:15px;color:var(--mut)}
+/* Steps */
+.steps{display:grid;gap:18px;margin-top:36px}
+@media(min-width:900px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{background:var(--cream);border:1px solid var(--line);border-radius:18px;padding:26px 22px;position:relative}
+.step .num{width:42px;height:42px;border-radius:50%;background:var(--green);color:var(--gold);font-weight:800;font-size:18px;display:flex;align-items:center;justify-content:center}
+.step h3{font-size:17px;margin:14px 0 6px;color:var(--green)}
+.step p{font-size:14.5px;color:var(--mut)}
+/* Who */
+.who{background:linear-gradient(150deg,#082e22,#0e5c44);border-radius:26px;padding:44px 30px;color:#fff;margin-top:36px}
+.who h2{color:#fff}.who .lead{color:#c4e2d5}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.chip{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:11px 20px;font-weight:700;font-size:15.5px}
+.chip:hover{background:rgba(245,185,66,.22);border-color:var(--gold)}
+/* Pricing */
+.price{display:grid;gap:20px;margin-top:36px;align-items:stretch}
+@media(min-width:820px){.price{grid-template-columns:1fr 1fr;max-width:860px}}
+.plan{background:#fff;border:1.5px solid #eee3cd;border-radius:22px;padding:34px 30px;position:relative}
+.plan.hot{border:2.5px solid var(--gold);box-shadow:0 20px 44px rgba(196,123,18,.16)}
+.badge{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--gold);color:#4a2c00;font-weight:800;font-size:12.5px;padding:6px 16px;border-radius:999px;letter-spacing:.6px;white-space:nowrap}
+.plan h3{font-size:19px;color:var(--green)}
+.amt{font-size:46px;font-weight:800;color:var(--ink);margin:10px 0 2px;letter-spacing:-1px}
+.amt span{font-size:16px;font-weight:600;color:var(--mut)}
+.plan ul{list-style:none;margin:18px 0 24px}
+.plan li{padding:7px 0 7px 30px;position:relative;font-size:15.5px;color:#3c4a42;border-bottom:1px dashed #f0e6d2}
+.plan li:last-child{border-bottom:none}
+.plan li::before{content:"✓";position:absolute;left:2px;color:var(--wa);font-weight:800}
+.plan .btn{width:100%;justify-content:center}
+.btn-dark{background:var(--green);color:#fff}
+.pricenote{margin-top:18px;font-size:14.5px;color:var(--mut)}
+/* FAQ */
+.faq{margin-top:32px;max-width:820px}
+details{background:#fff;border:1px solid #eee3cd;border-radius:15px;padding:19px 22px;margin-bottom:12px}
+summary{font-weight:700;font-size:16.5px;color:var(--green);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:14px}
+summary::after{content:"+";font-size:22px;color:#c47b12;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--mut);font-size:15.5px}
+/* CTA */
+.cta{background:radial-gradient(700px 340px at 50% -30%,#177a5b,transparent 65%),linear-gradient(150deg,#082e22,#0e5c44);border-radius:26px;color:#fff;text-align:center;padding:56px 26px;margin:64px 0 8px}
+.cta h2{color:#fff}
+.cta p{color:#c4e2d5;font-size:17px;max-width:560px;margin:0 auto}
+.cta .btn{margin-top:28px}
+/* Footer */
+footer{background:#071f17;color:#b9d4c7;margin-top:70px;padding:56px 0 30px;font-size:15px}
+.fgrid{display:grid;gap:34px}
+@media(min-width:820px){.fgrid{grid-template-columns:1.4fr 1fr 1fr}}
+footer h4{color:#fff;font-size:16px;margin-bottom:13px}
+footer a{color:#b9d4c7;display:block;padding:4px 0}
+footer a:hover{color:var(--gold)}
+.fbrand{display:flex;align-items:center;gap:11px;color:#fff;font-weight:800;font-size:21px;margin-bottom:12px}
+.fbot{border-top:1px solid rgba(255,255,255,.13);margin-top:38px;padding-top:22px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:13.5px;color:#8fb3a3}
+.floatwa{position:fixed;right:18px;bottom:18px;z-index:60;background:var(--wa);color:#fff;font-weight:800;padding:14px 22px;border-radius:999px;box-shadow:0 12px 30px rgba(0,0,0,.28);display:flex;gap:8px;align-items:center}
 </style>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <div class="logo">📒</div>
-    <h1>Udhar Vahivati</h1>
-    <p class="tag">Boliye, khata apne aap likh jayega</p>
-    <p class="sub">Chhoti dukano ke liye voice se chalne wala digital khata — Gujarati, Hindi, English, jaise aap bolo.</p>
-    <a class="btn" href="https://wa.me/917383846802?text=Namaste%2C%20muje%20Udhar%20Vahivati%20ka%20free%20trial%20chahiye">WhatsApp par Free Trial Maango</a>
+
+<nav>
+  <div class="navin">
+    <a class="brand" href="#"><span class="mark">U</span><span>Udhar Vahivati<small>Voice Digital Khata</small></span></a>
+    <div class="navlinks">
+      <a href="#features">Features</a>
+      <a href="#kaise">Kaise chalta hai</a>
+      <a href="#kiske">Kiske liye</a>
+      <a href="#daam">Daam</a>
+      <a href="#sawal">Sawal-Jawab</a>
+      <a class="navcta" href="https://wa.me/917383846802?text=Mujhe%20Udhar%20Vahivati%20ka%207%20din%20free%20trial%20chahiye">Free Trial</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap herogrid">
+    <div>
+      <span class="pill">🎙️ WhatsApp Voice Khata — Gujarati · Hindi · English</span>
+      <h1>Boliye, <span class="hl">khata apne aap</span> likh jayega</h1>
+      <p class="herosub">Copy-pen ki jhanjhat khatm. WhatsApp par voice note bhejo jaise dukaan par bolte ho — udhaar, jama, har customer ka hisaab apne aap likh jayega. Na type karna, na app seekhna.</p>
+      <div class="herobtns">
+        <a class="btn btn-wa" href="https://wa.me/917383846802?text=Mujhe%20Udhar%20Vahivati%20ka%207%20din%20free%20trial%20chahiye">💬 7 Din Free Trial Shuru Karo</a>
+        <a class="btn btn-ghost" href="#kaise">Kaise chalta hai ↓</a>
+      </div>
+      <p class="heronote"><b>7 din bilkul free</b> · Roz ke minutes ki limit ke saath · Pasand aaye tabhi paisa do</p>
+    </div>
+    <div class="phone" aria-label="Udhar Vahivati WhatsApp demo">
+      <div class="screen">
+        <div class="wahead"><span class="av">U</span><span><b>Udhar Vahivati</b><span>official business account</span></span></div>
+        <div class="chat">
+          <div class="msg me"><div class="voice"><span class="play">▶</span><span class="wave"><i style="height:8px"></i><i style="height:16px"></i><i style="height:24px"></i><i style="height:12px"></i><i style="height:20px"></i><i style="height:26px"></i><i style="height:14px"></i><i style="height:22px"></i><i style="height:10px"></i><i style="height:18px"></i><i style="height:24px"></i><i style="height:12px"></i></span><b>0:42</b></div><span class="t">9:14 PM ✓✓</span></div>
+          <div class="msg bot">Samajh gaya 🙏 Ye entry likhu?
+            <table>
+              <tr><td>Ramesh — engine oil 1L</td><td>₹450</td></tr>
+              <tr><td>Ramesh — brake shoe</td><td>₹280</td></tr>
+              <tr><td>Suresh — chain kit</td><td>₹1,150</td></tr>
+              <tr><td>Suresh — jama (cash)</td><td>−₹500</td></tr>
+              <tr class="tot"><td>Ramesh baki kul</td><td>₹2,340</td></tr>
+            </table>
+            <div class="confirm"><span class="yes">✓ Ha, likh do</span><span class="no">Badlo</span></div>
+            <span class="t">9:14 PM</span>
+          </div>
+          <div class="msg me">Ha likh do<span class="t">9:15 PM ✓✓</span></div>
+          <div class="msg bot">✅ Likh diya. Aaj ka kul udhaar ₹1,880, jama ₹500.<span class="t">9:15 PM</span></div>
+        </div>
+      </div>
+    </div>
   </div>
 </header>
 
-<section>
+<div class="strip">
+  <div class="stripin">
+    <div><b>7 din</b><span>Free trial</span></div>
+    <div><b>3 bhasha</b><span>Gujarati · Hindi · English mix</span></div>
+    <div><b>1 voice note</b><span>kai customer, kai item</span></div>
+    <div><b>Har ghante</b><span>data ka backup</span></div>
+  </div>
+</div>
+
+<section id="features">
   <div class="wrap">
-    <h2>Ye kya karta hai?</h2>
-    <div class="cards">
-      <div class="card"><div class="ic">🎙️</div><h3>Bolkar entry</h3><p>Ek voice note me kai customer, kai item bolo — udhaar aur jama apne aap sahi customer ke khate me likh jayega. Likha hua pehle dikhega, aapke haan ke baad hi save hoga.</p></div>
-      <div class="card"><div class="ic">👥</div><h3>Customer-wise hisaab</h3><p>Har customer ka alag khata, tareekh-samay ke saath pura hisaab. Kiska kitna baki hai, ek nazar me pata.</p></div>
-      <div class="card"><div class="ic">🌙</div><h3>Raat ko hisaab message</h3><p>Din bhar ki entry ka hisaab raat ko customer ko bhej sakte ho, taaki koi galti ho to turant pakdi jaye.</p></div>
-      <div class="card"><div class="ic">🧾</div><h3>Order list</h3><p>Supplier-wise order list bhi bolkar banao. Maal aaye to tick karo, jo nahi aaya woh baki dikhega — yaad dilana aasan.</p></div>
+    <p class="kicker">Features</p>
+    <h2>Dukaan ka pura hisaab,<br>sirf bolne se</h2>
+    <p class="lead">Jo kaam copy me ghante lagata tha, woh ab ek voice note me hoga — aur galti ki gunjaish bhi kam, kyunki save hone se pehle aap khud confirm karoge.</p>
+    <div class="grid c3">
+      <div class="card"><div class="ic">🎙️</div><h3>Ek note, kai customer</h3><p>Ek hi voice note me 4–5 customer aur har ek ke 10–12 item bolo. Sab apne-apne khate me alag-alag likh jayega.</p></div>
+      <div class="card"><div class="ic">✅</div><h3>Confirm ke baad hi save</h3><p>Entry pehle dikhegi. Shak ho ya badi rakam ho to pehle puchega. Aapke "ha" ke bina kuch save nahi hota.</p></div>
+      <div class="card"><div class="ic">👥</div><h3>Customer-wise hisaab</h3><p>Har customer ka alag khata — purana baki, udhaar, jama, replacement, tareekh-samay ke saath pura hisaab.</p></div>
+      <div class="card"><div class="ic">🌙</div><h3>Raat ko hisaab message</h3><p>Din bhar ka hisaab raat ko customer ko bhejne ka option, on/off aapke haath me. Galti ho to turant pakdi jaye.</p></div>
+      <div class="card"><div class="ic">🧾</div><h3>Order list tick-baki</h3><p>Brand ya supplier-wise order list bolkar banao. Maal aaye to tick, jo nahi aaya woh pending — reminder aasan.</p></div>
+      <div class="card"><div class="ic">🖨️</div><h3>Print aur download</h3><p>Din-wise ya mahina-wise ledger print karo ya PDF/Excel me download karo. "December ka hisaab bhejo" — file hazir.</p></div>
+      <div class="card"><div class="ic">🛡️</div><h3>Har ghante backup</h3><p>Har entry turant save, har ghante backup copy, roz raat ek aur copy. Aapka data gayab nahi hoga.</p></div>
+      <div class="card"><div class="ic">🗣️</div><h3>Apni bhasha me bolo</h3><p>Gujarati, Hindi, English — mix me bolo jaise roz bolte ho. Marwari mix bhi samajhne ki koshish karega, shak par puchega.</p></div>
+      <div class="card"><div class="ic">📱</div><h3>Koi app nahi seekhna</h3><p>Sab kuch WhatsApp par. Bolna hai, padhna hai, "ha" kehna hai — bas itna hi kaam hai aapka.</p></div>
     </div>
   </div>
 </section>
 
-<section>
+<section id="kaise">
   <div class="wrap">
-    <h2>Kaise chalta hai?</h2>
-    <ol class="steps">
-      <li>WhatsApp par voice note bhejo — jaise dukaan par bolte ho.</li>
-      <li>Udhar Vahivati entry likh kar dikhayega, customer ke hisaab se alag-alag.</li>
-      <li>Aap confirm karo, tabhi save hoga. Shak ho to pehle puchega.</li>
-      <li>Jab chaho, kisi bhi customer ka pura hisaab dekho ya bhej do.</li>
-    </ol>
+    <p class="kicker">Kaise chalta hai</p>
+    <h2>Chaukhat se khate tak,<br>chaar aasan kadam</h2>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><h3>Voice note bhejo</h3><p>WhatsApp par bolo: "Ramesh ko oil 450 ka, Suresh ne 500 jama kiye…" jaise dukaan par bolte ho.</p></div>
+      <div class="step"><div class="num">2</div><h3>Entry dikhegi</h3><p>Udhar Vahivati customer-wise entry likh kar dikhayega, kul baki ke saath.</p></div>
+      <div class="step"><div class="num">3</div><h3>Confirm karo</h3><p>Sahi ho to "ha" bolo, tabhi save hoga. Galat ho to bolo, sudhaar dega.</p></div>
+      <div class="step"><div class="num">4</div><h3>Hisaab kabhi bhi</h3><p>Kisi bhi customer ka pura hisaab dekho, bhejo, print karo ya download karo — jab chaho.</p></div>
+    </div>
   </div>
 </section>
 
-<section>
+<section id="kiske">
   <div class="wrap">
-    <h2>Daam</h2>
+    <div class="who">
+      <p class="kicker" style="color:var(--gold)">Kiske liye hai</p>
+      <h2>Har woh dukaan jaha udhaar chalta hai</h2>
+      <p class="lead">Har kaam ke item aur shabd alag hote hain — Udhar Vahivati aapki dukaan ke hisaab se seekhta jayega.</p>
+      <div class="chips">
+        <span class="chip">🛒 Kirana dukaan</span>
+        <span class="chip">🔧 Garage / Mechanic</span>
+        <span class="chip">💊 Medical store</span>
+        <span class="chip">🥛 Doodh dairy</span>
+        <span class="chip">🔩 Hardware</span>
+        <span class="chip">☕ Chai-paan</span>
+        <span class="chip">🚗 Auto parts</span>
+        <span class="chip">🏪 General store</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="daam">
+  <div class="wrap">
+    <p class="kicker">Daam</p>
+    <h2>Saaf daam, koi chhupa kharch nahi</h2>
+    <p class="lead">Pehle 7 din free trial me apni dukaan par chala kar dekho. Pasand aaye tabhi paisa do.</p>
     <div class="price">
       <div class="plan">
         <h3>Khata</h3>
-        <div class="amt">₹299<span>/mahina</span></div>
-        <p>Voice udhaar-jama entry, customer-wise hisaab</p>
+        <div class="amt">₹299<span> /mahina</span></div>
+        <ul>
+          <li>Voice udhaar-jama entry</li>
+          <li>Customer-wise pura hisaab</li>
+          <li>Confirm ke baad hi save</li>
+          <li>Print / download ledger</li>
+          <li>Har ghante backup</li>
+        </ul>
+        <a class="btn btn-dark" href="https://wa.me/917383846802?text=Mujhe%20Udhar%20Vahivati%20ka%207%20din%20free%20trial%20chahiye">Free Trial Shuru Karo</a>
       </div>
       <div class="plan hot">
+        <span class="badge">SABSE KAAM KA</span>
         <h3>Khata + Order List</h3>
-        <div class="amt">₹699<span>/mahina</span></div>
-        <p>Khata ke sab fayde + supplier order list, tick-baki hisaab</p>
+        <div class="amt">₹699<span> /mahina</span></div>
+        <ul>
+          <li>Khata pack ki sab suvidha</li>
+          <li>Brand / supplier-wise order list</li>
+          <li>Maal aane par tick, baki pending</li>
+          <li>Supplier ko reminder aasan</li>
+          <li>Raat ko hisaab message option</li>
+        </ul>
+        <a class="btn btn-wa" href="https://wa.me/917383846802?text=Mujhe%20Udhar%20Vahivati%20ka%207%20din%20free%20trial%20chahiye">Free Trial Shuru Karo</a>
       </div>
     </div>
-    <p style="margin-top:12px;font-size:14px;color:#555">Pehle free trial me chala kar dekho, pasand aaye tabhi paisa do.</p>
+    <p class="pricenote">7 din free trial me roz ke minutes ki limit rahegi. Daam aage badal sakte hain — jo daam aapke pack shuru hote samay hoga, wahi us mahine ke liye pakka rahega.</p>
   </div>
 </section>
 
-<section>
+<section id="sawal">
   <div class="wrap">
-    <h2>Sampark</h2>
-    <div class="contact">
-      <p>📱 WhatsApp / Phone: <a href="https://wa.me/917383846802">+91 7383846802</a></p>
-      <p>✉️ Email: <a href="mailto:akhilpatel52@gmail.com">akhilpatel52@gmail.com</a></p>
-      <p>🏪 Rameshwar Auto, Sanand, Ahmedabad, Gujarat — 382110</p>
+    <p class="kicker">Sawal-Jawab</p>
+    <h2>Man me jo sawal hai,<br>uska jawab yaha hai</h2>
+    <div class="faq">
+      <details><summary>Mujhe koi app download karna padega?</summary><p>Nahi. Sab kuch WhatsApp par chalega. Aap voice note bhejoge, jawab wahi milega. Kuch naya seekhna nahi padega.</p></details>
+      <details><summary>Main Gujarati me bolta hu, chalega?</summary><p>Bilkul. Gujarati, Hindi, English — mix me bolo jaise roz bolte ho. Jaha shak hoga, waha pehle puchega, galat entry nahi likhega.</p></details>
+      <details><summary>Galat entry likh gayi to?</summary><p>Save hone se pehle entry dikhti hai aur aap confirm karte ho. Baad me bhi galti pakdi jaye to sudhaar ho sakta hai, purana record bhi rehta hai taaki hisaab saaf rahe.</p></details>
+      <details><summary>Mera data surakshit hai?</summary><p>Ha. Har entry turant save hoti hai, har ghante backup banta hai. Aapka khata kisi ko becha ya diya nahi jayega. Aap kabhi bhi apna hisaab PDF/Excel me download kar sakte ho.</p></details>
+      <details><summary>Free trial ke baad kya hoga?</summary><p>7 din baad nayi entry band ho jayegi, lekin purana hisaab surakshit rahega aur dikhta rahega. Paisa dete hi sab wahi se phir chalu ho jayega, data waisa ka waisa.</p></details>
+      <details><summary>Ek din me kitna bol sakte hain?</summary><p>Trial me roz ke minutes ki limit rahegi, paisa wale pack me limit zyada hogi. Aam dukaan ke liye kuch minute roz kaafi hote hain — ek minute me 10–15 item bol sakte ho.</p></details>
+      <details><summary>Customer ko hisaab bhejna hai to?</summary><p>Raat ko hisaab message ka option hai, aap on/off kar sakte ho. Kisi ek customer ka pura hisaab jab chaho tab bhej sakte ho.</p></details>
     </div>
-  </div>
-</section>
 
-<section>
-  <div class="wrap">
-    <h2>Privacy</h2>
-    <div class="privacy">
-      Aapka khata aapka hai. Aapke customer aur hisaab ki jaankari kisi teesre ko bechi ya di nahi jayegi. Entry sirf aapke confirm karne ke baad save hoti hai, aur aap kabhi bhi apna hisaab dekh sakte ho. Sawal ho to upar diye number/email par sampark karo.
+    <div class="cta">
+      <h2>Aaj hi bolkar dekho</h2>
+      <p>7 din free trial. Ek voice note bhejo, khata apne aap likhta dekho. Pasand na aaye to kuch nahi dena.</p>
+      <a class="btn btn-wa" href="https://wa.me/917383846802?text=Mujhe%20Udhar%20Vahivati%20ka%207%20din%20free%20trial%20chahiye">💬 WhatsApp par Free Trial Maango</a>
     </div>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <p><b>Udhar Vahivati</b> — Rameshwar Auto, Sanand, Ahmedabad, Gujarat 382110</p>
-    <p>Boliye, khata apne aap likh jayega 🙏</p>
+    <div class="fgrid">
+      <div>
+        <div class="fbrand"><span class="mark" style="width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--gold),#e08a1e);color:var(--green);display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:22px">U</span>Udhar Vahivati</div>
+        <p>Boliye, khata apne aap likh jayega. Chhoti dukano ke liye WhatsApp voice digital khata.</p>
+      </div>
+      <div>
+        <h4>Sampark</h4>
+        <a href="https://wa.me/917383846802">📱 WhatsApp: +91 7383846802</a>
+        <a href="tel:+917383846802">📞 Phone: +91 7383846802</a>
+        <a href="mailto:akhilpatel52@gmail.com">✉️ akhilpatel52@gmail.com</a>
+        <p style="padding:4px 0">🏪 Rameshwar Auto, Sanand,<br>Ahmedabad, Gujarat — 382110</p>
+      </div>
+      <div>
+        <h4>Jaankari</h4>
+        <a href="#features">Features</a>
+        <a href="#daam">Daam</a>
+        <a href="#sawal">Sawal-Jawab</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="refund.html">Refund Policy</a>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>© 2026 Udhar Vahivati · Rameshwar Auto, Sanand, Ahmedabad 382110</span>
+      <span>Boliye, khata apne aap likh jayega 🙏</span>
+    </div>
   </div>
 </footer>
+
+<a class="floatwa" href="https://wa.me/917383846802?text=Mujhe%20Udhar%20Vahivati%20ka%207%20din%20free%20trial%20chahiye">💬 Free Trial</a>
 </body>
 </html>
