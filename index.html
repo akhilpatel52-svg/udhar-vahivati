@@ -63,10 +63,12 @@ h1 .hl{color:var(--gold)}
 .msg td{padding:3px 0;border-bottom:1px dashed #e3e3e3}
 .msg td:last-child{text-align:right;font-weight:700}
 .msg .tot td{border-bottom:none;border-top:1.5px solid #075e54;font-weight:800;color:#075e54}
-.confirm{display:flex;gap:8px;margin-top:9px}
-.confirm span{flex:1;text-align:center;font-weight:700;font-size:13px;padding:7px 0;border-radius:9px}
-.confirm .yes{background:#22c55e;color:#fff}
-.confirm .no{background:#f1f1f1;color:#555}
+.confirm{margin:9px -13px -10px;border-top:1px solid #e3e3e3}
+.confirm span{display:block;text-align:center;font-weight:700;font-size:14px;padding:9px 0;border-bottom:1px solid #eee;color:#128c7e}
+.confirm span:last-child{border-bottom:none}
+.tick{display:inline-block;background:#fff;border-radius:999px;padding:1px 7px;box-shadow:0 1px 3px rgba(0,0,0,.2);font-size:13px;margin-top:-6px}
+.entry b{display:block;margin-top:7px}
+.entry .line{padding:2px 0}
 /* Strip */
 .strip{background:var(--cream);border-bottom:1px solid var(--line)}
 .stripin{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;padding:26px 20px;max-width:1120px;margin:0 auto;text-align:center}
@@ -175,19 +177,18 @@ footer a:hover{color:var(--gold)}
         <div class="wahead"><span class="av">U</span><span><b>Udhar Vahivati</b><span>official business account</span></span></div>
         <div class="chat">
           <div class="msg me"><div class="voice"><span class="play">▶</span><span class="wave"><i style="height:8px"></i><i style="height:16px"></i><i style="height:24px"></i><i style="height:12px"></i><i style="height:20px"></i><i style="height:26px"></i><i style="height:14px"></i><i style="height:22px"></i><i style="height:10px"></i><i style="height:18px"></i><i style="height:24px"></i><i style="height:12px"></i></span><b>0:42</b></div><span class="t">9:14 PM ✓✓</span></div>
-          <div class="msg bot">Samajh gaya 🙏 Ye entry likhu?
-            <table>
-              <tr><td>Ramesh — engine oil 1L</td><td>₹450</td></tr>
-              <tr><td>Ramesh — brake shoe</td><td>₹280</td></tr>
-              <tr><td>Suresh — chain kit</td><td>₹1,150</td></tr>
-              <tr><td>Suresh — jama (cash)</td><td>−₹500</td></tr>
-              <tr class="tot"><td>Ramesh baki kul</td><td>₹2,340</td></tr>
-            </table>
-            <div class="confirm"><span class="yes">✓ Ha, likh do</span><span class="no">Badlo</span></div>
+          <div class="msg bot entry"><b>2. Pradeep Ganasar</b>
+            <div class="line">• ₹80 — Grease</div>
+            <div class="line">• ₹100 — Liner</div>
+            <div class="line">• ₹130 — Brake Shoe</div>
+            <b>5. Kiritbhai</b>
+            <div class="line">• ₹200 — Oil</div>
+            <div class="line">• −₹500 Jama</div>
             <span class="t">9:14 PM</span>
+            <div class="confirm"><span>Confirm ✅</span><span>Edit ✏️</span><span>Cancel ❌</span></div>
           </div>
-          <div class="msg me">Ha likh do<span class="t">9:15 PM ✓✓</span></div>
-          <div class="msg bot">✅ Likh diya. Aaj ka kul udhaar ₹1,880, jama ₹500.<span class="t">9:15 PM</span></div>
+          <div><span class="tick">✅</span></div>
+          <div class="msg me" style="font-size:13px">✅ tick lagaya = entry save, koi extra message nahi<span class="t">9:15 PM ✓✓</span></div>
         </div>
       </div>
     </div>
@@ -199,7 +200,7 @@ footer a:hover{color:var(--gold)}
     <div><b>7 din</b><span>Free trial</span></div>
     <div><b>3 bhasha</b><span>Gujarati · Hindi · English mix</span></div>
     <div><b>1 voice note</b><span>kai customer, kai item</span></div>
-    <div><b>Har ghante</b><span>data ka backup</span></div>
+    <div><b>Har entry</b><span>turant backup</span></div>
   </div>
 </div>
 
@@ -210,12 +211,12 @@ footer a:hover{color:var(--gold)}
     <p class="lead">Jo kaam copy me ghante lagata tha, woh ab ek voice note me hoga — aur galti ki gunjaish bhi kam, kyunki save hone se pehle aap khud confirm karoge.</p>
     <div class="grid c3">
       <div class="card"><div class="ic">🎙️</div><h3>Ek note, kai customer</h3><p>Ek hi voice note me 4–5 customer aur har ek ke 10–12 item bolo. Sab apne-apne khate me alag-alag likh jayega.</p></div>
-      <div class="card"><div class="ic">✅</div><h3>Confirm ke baad hi save</h3><p>Entry pehle dikhegi. Shak ho ya badi rakam ho to pehle puchega. Aapke "ha" ke bina kuch save nahi hota.</p></div>
+      <div class="card"><div class="ic">✅</div><h3>Confirm ke baad hi save</h3><p>Entry code + naam ke saath dikhegi, rate left side me. ✅ tick lagao ya Confirm dabao, tabhi save. Galti ho to Edit — sirf galti sudhregi, baki sab waisa hi rahega.</p></div>
       <div class="card"><div class="ic">👥</div><h3>Customer-wise hisaab</h3><p>Har customer ka alag khata — purana baki, udhaar, jama, replacement, tareekh-samay ke saath pura hisaab.</p></div>
       <div class="card"><div class="ic">🌙</div><h3>Raat ko hisaab message</h3><p>Din bhar ka hisaab raat ko customer ko bhejne ka option, on/off aapke haath me. Galti ho to turant pakdi jaye.</p></div>
       <div class="card"><div class="ic">⌨️</div><h3>Likh kar ya photo se bhi</h3><p>Minute khatm ho jaye to likh kar entry karo — minute nahi kategi. Bill ya purane khate ki photo bhejo, entry ban jayegi (2 message katega).</p></div>
       <div class="card"><div class="ic">🖨️</div><h3>Print aur download</h3><p>Din-wise ya mahina-wise ledger print karo ya PDF/Excel me download karo. "December ka hisaab bhejo" — file hazir.</p></div>
-      <div class="card"><div class="ic">🛡️</div><h3>Har ghante backup</h3><p>Har entry turant save, har ghante backup copy, roz raat ek aur copy. Aapka data gayab nahi hoga.</p></div>
+      <div class="card"><div class="ic">🛡️</div><h3>Har entry ka turant backup</h3><p>Confirm dabate hi har entry turant server par save aur backup ho jati hai. WhatsApp delete ho jaye, tab bhi khata waisa hi rahega.</p></div>
       <div class="card"><div class="ic">🗣️</div><h3>Apni bhasha me bolo</h3><p>Gujarati, Hindi, English — mix me bolo jaise roz bolte ho. Marwari mix bhi samajhne ki koshish karega, shak par puchega.</p></div>
       <div class="card"><div class="ic">📱</div><h3>Koi app nahi seekhna</h3><p>Sab kuch WhatsApp par. Bolna hai, padhna hai, "ha" kehna hai — bas itna hi kaam hai aapka.</p></div>
     </div>
@@ -228,8 +229,8 @@ footer a:hover{color:var(--gold)}
     <h2>Chaukhat se khate tak,<br>chaar aasan kadam</h2>
     <div class="steps">
       <div class="step"><div class="num">1</div><h3>Voice note bhejo</h3><p>WhatsApp par bolo: "Ramesh ko oil 450 ka, Suresh ne 500 jama kiye…" jaise dukaan par bolte ho.</p></div>
-      <div class="step"><div class="num">2</div><h3>Entry dikhegi</h3><p>Udhar Vahivati customer-wise entry likh kar dikhayega, kul baki ke saath.</p></div>
-      <div class="step"><div class="num">3</div><h3>Confirm karo</h3><p>Sahi ho to "ha" bolo, tabhi save hoga. Galat ho to bolo, sudhaar dega.</p></div>
+      <div class="step"><div class="num">2</div><h3>Entry dikhegi</h3><p>Code + naam, rate left side me — chhota sa message, ek nazar me check ho jayega.</p></div>
+      <div class="step"><div class="num">3</div><h3>Confirm karo</h3><p>✅ tick lagao ya Confirm dabao — save ho jayega, koi extra message nahi. Galti ho to Edit dabakar sirf galti bolo.</p></div>
       <div class="step"><div class="num">4</div><h3>Hisaab kabhi bhi</h3><p>Kisi bhi customer ka pura hisaab dekho, bhejo, print karo ya download karo — jab chaho.</p></div>
     </div>
   </div>
@@ -269,7 +270,7 @@ footer a:hover{color:var(--gold)}
           <li>Voice, likhi aur photo entry</li>
           <li>Customer-wise pura hisaab, dashboard link</li>
           <li>Confirm ke baad hi save</li>
-          <li>Har ghante backup</li>
+          <li>Har entry ka turant backup</li>
         </ul>
         <a class="btn btn-dark" href="https://wa.me/917383846802?text=Mujhe%20Udhar%20Vahivati%20ka%207%20din%20free%20trial%20chahiye">Free Trial Shuru Karo</a>
       </div>
@@ -328,7 +329,7 @@ footer a:hover{color:var(--gold)}
       <details><summary>Mujhe koi app download karna padega?</summary><p>Nahi. Sab kuch WhatsApp par chalega. Aap voice note bhejoge, jawab wahi milega. Kuch naya seekhna nahi padega.</p></details>
       <details><summary>Main Gujarati me bolta hu, chalega?</summary><p>Bilkul. Gujarati, Hindi, English — mix me bolo jaise roz bolte ho. Jaha shak hoga, waha pehle puchega, galat entry nahi likhega.</p></details>
       <details><summary>Galat entry likh gayi to?</summary><p>Save hone se pehle entry dikhti hai aur aap confirm karte ho. Baad me bhi galti pakdi jaye to sudhaar ho sakta hai, purana record bhi rehta hai taaki hisaab saaf rahe.</p></details>
-      <details><summary>Mera data surakshit hai?</summary><p>Ha. Har entry turant save hoti hai, har ghante backup banta hai. Aapka khata kisi ko becha ya diya nahi jayega. Aap kabhi bhi apna hisaab PDF/Excel me download kar sakte ho.</p></details>
+      <details><summary>Mera data surakshit hai?</summary><p>Ha. Har entry ka turant backup banta hai — Confirm dabate hi entry server par save ho jati hai. Aapka khata kisi ko becha ya diya nahi jayega. Aap kabhi bhi apna hisaab PDF/Excel me download kar sakte ho.</p></details>
       <details><summary>Free trial ke baad kya hoga?</summary><p>7 din baad nayi entry band ho jayegi, lekin purana hisaab surakshit rahega aur dikhta rahega. Paisa dete hi sab wahi se phir chalu ho jayega, data waisa ka waisa.</p></details>
       <details><summary>Ek din me kitna bol sakte hain?</summary><p>Minute poore mahine ke hain, roz ki alag limit nahi — jab zyada kaam ho tab zyada bolo. Free trial me 7 din ke liye 50 voice minute + 100 message milte hain. Ek minute me 10–15 item bol sakte ho.</p></details>
       <details><summary>Customer ko hisaab bhejna hai to?</summary><p>Raat ko hisaab message ka option hai, aap on/off kar sakte ho. Kisi ek customer ka pura hisaab jab chaho tab bhej sakte ho.</p></details>
